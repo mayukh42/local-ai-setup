@@ -1,0 +1,60 @@
+{
+ "exe": "component:strata-nemochonk",
+ "args": [
+  "--model",
+  "/data/Strata-data/models/nemochonk/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S.gguf",
+  "--ctx",
+  "131072",
+  "--vision",
+  "/data/Strata-data/models/nemochonk/NemoChonk-Nano-95B-A7B-Vision.strata",
+  "--vision-mode",
+  "cpu"
+ ],
+ "cwd": "/opt/strata/terminal",
+ "tokenizer": "/data/Strata-data/models/nemochonk/tokenizer-serve",
+ "model_name": "nemochonk-gsq-rco-iq3_s",
+ "arch": "nemochonk",
+ "log": "/data/install/strata-nemochonk-gsq-rco-iq3_s.log",
+ "lib_dirs": [],
+ "port": 8080,
+ "drafting": "off",
+ "family": "nemochonk",
+ "nemochonk_vision": "/data/Strata-data/models/nemochonk/NemoChonk-Nano-95B-A7B-Vision.strata",
+ "nemochonk_vision_device": "cpu",
+ "nemochonk_vision_ram_gib": 1.62,
+ "nemochonk_plan": {
+  "tier": "hybrid",
+  "tier_mode": "B",
+  "words": "the hot experts in video memory (6.6 of 33.2 GiB), the rest in RAM (30.8 GiB)",
+  "vram_use_gib": 10.67,
+  "ram_use_gib": 30.79,
+  "ssd_gib": 0.0
+ },
+ "sampling": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "min_p": 0.005
+ },
+ "gpu": 0,
+ "gpus_asked": true,
+ "shape_title": "Mistral 5 Nano NemoChonk-Nano-95B-A7B",
+ "args_written": [
+  "--model",
+  "/data/Strata-data/models/nemochonk/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S.gguf",
+  "--ctx",
+  "131072",
+  "--vision",
+  "/data/Strata-data/models/nemochonk/NemoChonk-Nano-95B-A7B-Vision.strata",
+  "--vision-mode",
+  "cpu"
+ ],
+ "mcp": {
+   "max_rounds": 25
+  },
+ "mcp_servers": {
+   "filesystem": {
+     "url": "http://filesystem-mcp:8015/mcp"
+   }
+ },
+ "state_epoch": 2
+}
